@@ -1,6 +1,6 @@
 dotfiles - my dwm, dmenu and st setup
 =====================================
-My setup as I run it: 4K at 240Hz, 120 DPI.
+4K at 240Hz, 120 DPI.
 
 
 Running
