@@ -10,8 +10,6 @@ symlink the rest:
 
     xinitrc               ~/.xinitrc
     Xresources            ~/.Xresources
-    zshenv                ~/.zshenv
-    zsh/zshrc             ~/.config/zsh/.zshrc
     picom, fontconfig,
     gtk-3.0, dmenu/apps,
     xdg-desktop-portal    ~/.config/<same name>
