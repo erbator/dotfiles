@@ -14,17 +14,16 @@ static const int topbar             = 1;        /* 0 means bottom bar */
 static const int user_bh            = 8;        /* 2 is the default spacing around the bar's font */
 static const char *fonts[]          = { "DejaVu Sans Mono:size=14" };
 static const char dmenufont[]       = "DejaVu Sans Mono:size=14";
-static const char col_gray1[]       = "#222222";
-static const char col_gray2[]       = "#444444";
+static const char col_gray1[]       = "#121118"; /* bar background, as in st */
+static const char col_gray2[]       = "#5c5a6e"; /* unfocused border, purple-grey as in st */
 static const char col_gray3[]       = "#bbbbbb";
 static const char col_gray4[]       = "#eeeeee";
 static const char col_gray5[]       = "#777777";
-static const char col_cyan[]        = "#7fbbb3"; /* everforest blue, as in st */
-static const char col_dark[]        = "#272e33"; /* everforest bg, text on blue */
+static const char col_purple[]      = "#a36db3"; /* selected tag and focused border, as in st */
 static const char *colors[][3]      = {
 	/*                   fg         bg         border   */
 	[SchemeNorm]     = { col_gray3, col_gray1, col_gray2 },
-	[SchemeSel]      = { col_dark,  col_cyan,  col_cyan  },
+	[SchemeSel]      = { col_gray1, col_purple, col_purple },
 	[SchemeOcc]      = { col_gray4, col_gray1, col_gray2 }, /* tags with windows */
 	[SchemeEmpty]    = { col_gray5, col_gray1, col_gray2 }, /* empty tags */
 };
@@ -76,7 +75,7 @@ static const Layout layouts[] = {
 
 /* commands */
 static char dmenumon[2] = "0"; /* component of dmenucmd, manipulated in spawn() */
-static const char *dmenucmd[] = { "/home/bator/.local/bin/dmenu_apps", "-m", dmenumon, "-fn", dmenufont, "-nb", col_gray1, "-nf", col_gray3, "-sb", col_cyan, "-sf", col_dark, NULL };
+static const char *dmenucmd[] = { "/home/bator/.local/bin/dmenu_apps", "-m", dmenumon, "-fn", dmenufont, "-nb", col_gray1, "-nf", col_gray3, "-sb", col_purple, "-sf", col_gray1, NULL };
 static const char *termcmd[]  = { "st", NULL };
 static const char *filecmd[]  = { "thunar", NULL };
 

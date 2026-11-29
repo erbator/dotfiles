@@ -5,7 +5,7 @@
  *
  * font: see http://freedesktop.org/software/fontconfig/fontconfig-user.html
  */
-static char *font = "JetBrainsMono Nerd Font Mono:size=14:antialias=true:autohint=true";
+static char *font = "Iosevka:size=18:antialias=true:autohint=true";
 static int borderpx = 14;
 
 /*
@@ -98,33 +98,33 @@ float alpha = 1;
 
 /* Terminal colors (16 first used in escape sequence) */
 static const char *colorname[] = {
-	/* 8 normal colors (Everforest Dark Hard) */
-	"#414b50",
-	"#e67e80",
-	"#a7c080",
-	"#dbbc7f",
-	"#7fbbb3",
-	"#d699b6",
-	"#83c092",
-	"#d3c6aa",
+	/* 8 normal colors */
+	"#121118",
+	"#58458C",
+	"#6B5A9D",
+	"#8577A9",
+	"#7D82BB",
+	"#9892B1",
+	"#ACA9E2",
+	"#c8c6d4",
 
 	/* 8 bright colors */
-	"#414b50",
-	"#e67e80",
-	"#a7c080",
-	"#dbbc7f",
-	"#7fbbb3",
-	"#d699b6",
-	"#83c092",
-	"#d3c6aa",
+	"#5c5a6e",
+	"#58458C",
+	"#6B5A9D",
+	"#8577A9",
+	"#7D82BB",
+	"#9892B1",
+	"#ACA9E2",
+	"#c8c6d4",
 
 	[255] = 0,
 
 	/* more colors can be added after 255 to use with DefaultXX */
-	"#d3c6aa", /* cursor */
-	"#272e33", /* reverse cursor */
-	"#d3c6aa", /* default foreground colour */
-	"#272e33", /* default background colour */
+	"#c8c6d4", /* cursor */
+	"#121118", /* reverse cursor */
+	"#c8c6d4", /* default foreground colour */
+	"#121118", /* default background colour */
 };
 
 
@@ -198,8 +198,8 @@ static Shortcut shortcuts[] = {
 	{ ControlMask,          XK_Print,       toggleprinter,  {.i =  0} },
 	{ ShiftMask,            XK_Print,       printscreen,    {.i =  0} },
 	{ XK_ANY_MOD,           XK_Print,       printsel,       {.i =  0} },
-	{ MODKEY|ShiftMask,     XK_Up,          zoom,           {.f = +1} },
-	{ MODKEY|ShiftMask,     XK_Down,        zoom,           {.f = -1} },
+	{ MODKEY|ShiftMask,     XK_Up,          zoom,           {.f = +2} },
+	{ MODKEY|ShiftMask,     XK_Down,        zoom,           {.f = -2} },
 	{ TERMMOD,              XK_Home,        zoomreset,      {.f =  0} },
 	{ TERMMOD,              XK_C,           clipcopy,       {.i =  0} },
 	{ TERMMOD,              XK_V,           clippaste,      {.i =  0} },
