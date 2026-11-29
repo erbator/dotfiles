@@ -1,5 +1,7 @@
 #!/bin/sh
-# region to ~/Documents/Screen, also copied to the clipboard
+# region (or whole screen with "full") to ~/Documents/Screen, also copied to the clipboard
 f="$HOME/Documents/Screen/screenshot-$(date +%Y%m%d-%H%M%S).png"
-maim -s -u "$f" \
+sel=-s
+[ "$1" = full ] && sel=
+maim $sel -u "$f" \
         && xclip -selection clipboard -t image/png -i "$f"

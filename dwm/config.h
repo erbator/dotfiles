@@ -86,6 +86,7 @@ static const Key keys[] = {
 	{ MODKEY,                       XK_w,      spawn,          SHCMD("$HOME/.local/bin/wallcycle") },
 	{ MODKEY,                       XK_F11,    spawn,          SHCMD("$HOME/.local/bin/webcam") },
 	{ MODKEY,                       XK_q,      killclient,     {0} },
+	{ MODKEY|ShiftMask,             XK_q,      spawn,          SHCMD("$HOME/.local/bin/forcekill") }, /* SIGKILL the window's process */
 	{ MODKEY|ShiftMask,             XK_x,      quit,           {0} },
 	{ MODKEY|ShiftMask,             XK_r,      quit,           {.i = 1} }, /* restart */
 	{ MODKEY,                       XK_d,      spawn,          {.v = dmenucmd } },
@@ -131,4 +132,7 @@ static const Key keys[] = {
 	{ MODKEY, XK_KP_Prior,         spawn, SHCMD("$HOME/.local/bin/mpris next") },
 	{ 0,      XK_Print,            spawn, SHCMD("$HOME/.local/bin/qscreen") },     /* region to clipboard */
 	{ MODKEY, XK_Print,            spawn, SHCMD("$HOME/.local/bin/screenshot") },  /* region to file and clipboard */
+	{ MODKEY, XK_p,                spawn, SHCMD("$HOME/.local/bin/colorpick") },   /* clicked pixel hex to clipboard */
+	{ MODKEY|ShiftMask, XK_Print, spawn, SHCMD("$HOME/.local/bin/screenshot full") }, /* whole screen to file and clipboard */
+	{ ShiftMask, XK_Print,         spawn, SHCMD("$HOME/.local/bin/screenshot full") }, /* whole screen to file and clipboard */
 };
