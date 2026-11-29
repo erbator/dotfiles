@@ -1,6 +1,6 @@
 #!/bin/sh
-# dmenu with a fixed list of apps; arguments are passed on to dmenu.
-app=$(printf '%s\n' pavucontrol chromium spotify prismlauncher discord deluge obs | dmenu "$@") || exit
-case $app in
-pavucontrol|chromium|spotify|prismlauncher|discord|deluge|obs) exec "$app" ;;
-esac
+# dmenu over ~/.config/dmenu/apps, one "name [command]" per line; arguments are passed on to dmenu.
+list=${XDG_CONFIG_HOME:-$HOME/.config}/dmenu/apps
+app=$(cut -d' ' -f1 "$list" | dmenu -i "$@" -c -l 10) || exit
+cmd=$(awk -v a="$app" '$1 == a { sub(/^[^ ]+ */, ""); print ($0 == "" ? a : $0); f = 1; exit } END { exit !f }' "$list") || exit
+exec sh -c "$cmd"
