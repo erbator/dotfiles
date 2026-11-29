@@ -7,10 +7,16 @@ if command -v xrandr >/dev/null; then
 fi
 xrdb -merge ~/.Xresources
 $HOME/.local/bin/wallcycle restore
-# let systemd/dbus services (xdg-desktop-portal-gtk) open windows on this display
+# session bus for apps started from X (spotify hangs without it); portals open windows on this display
+[ -n "$DBUS_SESSION_BUS_ADDRESS" ] || eval "$(dbus-launch --sh-syntax --exit-with-x11)"
 dbus-update-activation-environment --systemd DISPLAY XAUTHORITY
 # Qt: fonts from gtk-3.0/settings.ini, style from Kvantum (MateriaDark)
 export QT_QPA_PLATFORMTHEME=gtk3
 export QT_STYLE_OVERRIDE=kvantum
 ~/.local/bin/barstatus --xroot &
+picom -b
+setxkbmap hu
+# monitor off after 5 min idle (DPMS), no screensaver blanking before that
+xset s off dpms 0 0 300
+gentoo-pipewire-launcher &
 exec dwm
