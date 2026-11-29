@@ -1,0 +1,27 @@
+# dunst - notifications in the st/dwm palette
+
+[global]
+    font = JetBrains Mono 11
+    scale = 1                   # pixel values below are real pixels, not scaled by DPI
+    origin = top-right
+    offset = (16, 52)          # dwm gap, and bar height + gap: lines up with the windows
+    width = 500
+    padding = 15
+    horizontal_padding = 15
+    frame_width = 3
+    corner_radius = 0
+    separator_color = frame
+    background = "#121118"
+    foreground = "#c8c6d4"
+    frame_color = "#8577A9"
+
+[urgency_low]
+    frame_color = "#5c5a6e"
+    timeout = 5
+
+[urgency_normal]
+    timeout = 8
+
+[urgency_critical]
+    frame_color = "#ACA9E2"
+    timeout = 0
