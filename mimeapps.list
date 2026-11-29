@@ -11,3 +11,4 @@ image/heic=nsxiv.desktop
 image/avif=nsxiv.desktop
 image/jxl=nsxiv.desktop
 image/svg+xml=nsxiv.desktop
+x-scheme-handler/viber=viber.desktop
