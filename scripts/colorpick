@@ -1,0 +1,5 @@
+#!/bin/sh
+# click a pixel, copy its hex colour to the clipboard
+# maim's 1x1 BMP ends with the pixel as blue, green, red plus one padding byte
+hex=$(maim -st 0 -u -f bmp | tail -c 4 | od -An -tx1 | awk '{ print $3 $2 $1 }') || exit
+[ ${#hex} -eq 6 ] && printf '#%s' "$hex" | xclip -selection clipboard

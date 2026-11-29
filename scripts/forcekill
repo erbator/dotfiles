@@ -1,0 +1,6 @@
+#!/bin/sh
+# SIGKILL the process owning the focused window (needs the window to set _NET_WM_PID)
+id=$(xprop -root _NET_ACTIVE_WINDOW | awk '{ print $NF }')
+pid=$(xprop -id "$id" _NET_WM_PID | awk '{ print $NF }')
+case $pid in ''|*[!0-9]*) exit 1 ;; esac
+kill -9 "$pid"
