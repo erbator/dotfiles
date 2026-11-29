@@ -21,7 +21,7 @@ Clone to ~/src and symlink:
     picom, fontconfig,
     gtk-3.0,
     xdg-desktop-portal    ~/.config/<same name>
-    scripts/*, bar/*      ~/.local/bin
+    scripts/*             ~/.local/bin
 
 mimeapps.list is copied, not linked, since apps rewrite it.
 
