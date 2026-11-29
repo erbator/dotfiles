@@ -1,0 +1,38 @@
+/* terminal look: st palette, Iosevka, flat */
+* {
+	font-family: Iosevka;
+	border-radius: 0;
+	box-shadow: none;
+	text-shadow: none;
+	-gtk-icon-shadow: none;
+	-gtk-outline-radius: 0;
+}
+
+window, .background, headerbar, .titlebar, toolbar, .toolbar,
+.sidebar, placessidebar, treeview, iconview, .view, scrolledwindow,
+viewport, notebook, notebook header, notebook tab, menu, .menu,
+menubar, popover, popover contents, statusbar, entry, button,
+dialog, list, row, textview text, combobox, spinbutton {
+	background-color: #121118;
+	background-image: none;
+	color: #c8c6d4;
+	border-color: #5c5a6e;
+}
+
+button:hover, row:hover, menuitem:hover, notebook tab:hover {
+	background-color: #5c5a6e;
+}
+
+entry:focus, button:focus {
+	border-color: #a36db3;
+}
+
+:selected, selection, row:selected, menuitem:hover, notebook tab:checked,
+button:checked, .view:selected, treeview:selected, iconview:selected {
+	background-color: #a36db3;
+	color: #121118;
+}
+
+:disabled, :backdrop label {
+	color: #777777;
+}
