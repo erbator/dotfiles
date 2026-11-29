@@ -1,12 +1,12 @@
-dotfiles - my dwm, dmenu and st setup
-=====================================
+dotfiles - my dwm and dmenu setup
+=================================
 Gentoo, 4K at 240Hz, 120 DPI. The Arch version is tagged arch.
 
 
 Installation
 ------------
-Clone to ~/src, build and install dwm, dmenu and st with make, then
-symlink the rest:
+Clone to ~/src, build and install dwm and dmenu with make, clone
+st from github.com/erbator/st into ~/src/st, then symlink the rest:
 
     xinitrc               ~/.xinitrc
     Xresources            ~/.Xresources
@@ -45,10 +45,6 @@ Running
     Super+Numpad Enter           play/pause
     Super+Numpad + / -           volume up / down
     Super+Numpad 7 / 9           previous / next track
-    Shift+Up/Down, mouse wheel   scroll st
-    Alt+Up/Down                  scroll st 10 lines
-    Shift+PgUp/PgDn              scroll st one page
-    Alt+Shift+Up/Down            st font bigger/smaller
 
 dwm has no mouse bindings. Mouse is bloatware, if you cant do it on a kb
 dont't do it.
@@ -65,5 +61,3 @@ Patches (little overpatched, but goes smooth atleast):
            fixborders, clientresizehints, status2d, bar-height-spacing,
            borderrule
     dmenu  lineheight, center
-    st     scrollback, scrollback-mouse, scrollback-mouse-altscreen,
-           clipboard, alpha
