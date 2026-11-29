@@ -1,63 +1,32 @@
-dotfiles - my dwm and dmenu setup
-=================================
+dotfiles - configs and scripts for my dwm setup
+===============================================
 Gentoo, 4K at 240Hz, 120 DPI. The Arch version is tagged arch.
+
+The rest lives in its own repos, cloned into ~/src:
+
+    github.com/erbator/dwm
+    github.com/erbator/dmenu
+    github.com/erbator/st
+    github.com/erbator/zsh
+    github.com/erbator/nvim     ~/.config/nvim
 
 
 Installation
 ------------
-Clone to ~/src, build and install dwm and dmenu with make, clone
-st from github.com/erbator/st into ~/src/st, then symlink the rest:
+Clone to ~/src and symlink:
 
     xinitrc               ~/.xinitrc
     Xresources            ~/.Xresources
+    dmenu-apps            ~/.config/dmenu/apps
     picom, fontconfig,
-    gtk-3.0, dmenu/apps,
+    gtk-3.0,
     xdg-desktop-portal    ~/.config/<same name>
     scripts/*, bar/*      ~/.local/bin
 
 mimeapps.list is copied, not linked, since apps rewrite it.
 
 
-Running
--------
-    Super+Return                 terminal (st)
-    Super+d                      dmenu
-    Super+b                      hide / show bar
-    Super+e                      file manager
-    Super+w                      next wallpaper
-    Super+F11                    webcam
-    Super+q                      close window
-    Super+Shift+q                kill window's process
-    Super+p                      pick colour to clipboard
-    Super+arrows                 focus window
-    Super+Shift+Left/Right       resize master area
-    Super+Shift+Up/Down          resize window height
-    Super+j                      swap with master
-    Super+o / Super+Shift+o      more / fewer windows in master
-    Super+Tab / Super+Shift+Tab  next / previous tag
-    Super+1..9                   view tag
-    Super+Shift+1..9             move window to tag
-    Print                        screenshot to clipboard
-    Super+Print                  screenshot to file and clipboard
-    Shift+Print, Super+Shift+Print  whole screen to file and clipboard
-    Super+Shift+r                restart dwm
-    Super+Shift+x                quit dwm
-    Super+Numpad Enter           play/pause
-    Super+Numpad + / -           volume up / down
-    Super+Numpad 7 / 9           previous / next track
-
-dwm has no mouse bindings. Mouse is bloatware, if you cant do it on a kb
-dont't do it.
-
-
 Configuration
 -------------
 Wallpapers go in ~/Documents/Wallpapers, screenshots are saved to
-~/Documents/Screen.
-
-Patches (little overpatched, but goes smooth atleast):
-
-    dwm    restartsig, preserveonrestart, vanitygaps, center, cfacts,
-           fixborders, clientresizehints, status2d, bar-height-spacing,
-           borderrule
-    dmenu  lineheight, center
+~/Documents/Screen. dmenu-apps has one "name [command]" per line.

@@ -1,6 +1,4 @@
-*.o
-dmenu/dmenu
-dmenu/stest
-dwm/dwm
+dwm/
+dmenu/
 st/
 zsh/
