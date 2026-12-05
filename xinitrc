@@ -1,10 +1,5 @@
 cd ~
 
-# 3840x2160 at 240Hz on the first connected output
-if command -v xrandr >/dev/null; then
-	out=$(xrandr --query | awk '/ connected/ { print $1; exit }')
-	[ -n "$out" ] && xrandr --output "$out" --mode 3840x2160 --rate 240
-fi
 xrdb -merge ~/.Xresources
 $HOME/.local/bin/wallcycle restore
 # session bus for apps started from X (spotify hangs without it); portals open windows on this display
