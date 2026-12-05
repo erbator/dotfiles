@@ -18,5 +18,4 @@ picom -b
 setxkbmap hu
 # monitor off after 5 min idle (DPMS), no screensaver blanking before that
 xset s off dpms 0 0 300
-gentoo-pipewire-launcher &
 exec dwm
