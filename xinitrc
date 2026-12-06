@@ -15,6 +15,8 @@ export QT_QPA_PLATFORMTHEME=gtk3
 export QT_STYLE_OVERRIDE=kvantum
 ~/.local/bin/barstatus --xroot &
 picom -b
+# hide the pointer after 5 s without moving (unclutter-xfixes default)
+unclutter --timeout 5 &
 setxkbmap hu
 # monitor off after 5 min idle (DPMS), no screensaver blanking before that
 xset s off dpms 0 0 300
