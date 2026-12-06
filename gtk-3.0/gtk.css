@@ -36,3 +36,8 @@ button:checked, .view:selected, treeview:selected, iconview:selected {
 :disabled, :backdrop label {
 	color: #777777;
 }
+
+/* the file chooser sizes its window from its own font size (40x30 em, dpi applied twice),
+   which overflows 1080p at 120 dpi: shrink only that measurement, keep the text 11pt */
+filechooser { font-size: 6pt; }
+filechooser > * { font-size: 11pt; }
